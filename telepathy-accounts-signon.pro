@@ -1,4 +1,5 @@
 TEMPLATE = subdirs
 
 SUBDIRS += mcp-account-manager-uoa \
-    telepathy-sasl-signon
+    telepathy-sasl-signon \
+    tests

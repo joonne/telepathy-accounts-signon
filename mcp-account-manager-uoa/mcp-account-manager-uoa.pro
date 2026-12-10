@@ -7,10 +7,12 @@ PKGCONFIG += mission-control-plugins libaccounts-glib libsignon-glib
 
 SOURCES = empathy-webcredentials-monitor.c \
         mcp-account-manager-uoa.c \
-        mission-control-plugin.c
+        mission-control-plugin.c \
+        sign-in-failure.c
 
 HEADERS = mcp-account-manager-uoa.h\
-        empathy-webcredentials-monitor.h
+        empathy-webcredentials-monitor.h \
+        sign-in-failure.h
 
 target.path = $$system(pkg-config --variable=plugindir mission-control-plugins)
 INSTALLS += target
